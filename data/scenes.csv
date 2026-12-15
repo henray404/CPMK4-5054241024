@@ -1,0 +1,12 @@
+id,deskripsi,kondisi,cx,cy
+01,stopkontak di meja berserat kayu,tekstur,0.60,0.50
+02,tanda jalur evakuasi di batas panel kayu dan biru,struktur,0.45,0.42
+03,boneka berbulu di meja lab,tekstur,0.45,0.60
+04,jeruji hitam di atas pot tanaman,struktur,0.50,0.50
+05,piala Juara 1 di depan tanaman dan kusen kaca,tekstur,0.50,0.55
+06,plakat di meja dan kursi berlubang,tekstur,0.55,0.50
+07,tanda EXIT di bawah teralis,struktur,0.50,0.45
+08,APAR dan poster di dinding biru,struktur,0.55,0.60
+09,kotak P3K di dinding,struktur,0.50,0.45
+10,stiker peringatan di dinding kayu,tekstur,0.50,0.50
+11,access point dan kabel di dinding,struktur,0.60,0.60
